@@ -1,0 +1,15 @@
+bidict==0.23.1
+certifi==2025.10.5
+charset-normalizer==3.4.4
+dnspython==2.7.0
+eventlet==0.40.3
+greenlet==3.2.4
+h11==0.16.0
+idna==3.11
+python-engineio==4.12.3
+python-socketio==5.14.1
+requests==2.32.5
+simple-websocket==1.1.0
+urllib3==2.5.0
+websocket-client==1.9.0
+wsproto==1.2.0
